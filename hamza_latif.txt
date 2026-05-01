@@ -1,0 +1,9 @@
+Student Name: hamza latif
+Student ID: 25k-3098
+Registered Courses:
+OOP Theory
+OOP Lab
+ap
+ew
+mvc
+Total Credit Hours: 15
